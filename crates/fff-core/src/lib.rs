@@ -135,6 +135,9 @@ pub mod query_tracker;
 /// Core data types shared across the crate.
 pub mod types;
 
+/// Pluggable external scoring for domain-specific file boosting.
+pub mod external_scorer;
+
 /// Thread-safe shared handles for [`FilePicker`], [`FrecencyTracker`],
 /// and [`QueryTracker`].
 pub mod shared;
